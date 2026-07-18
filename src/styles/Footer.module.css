@@ -1,0 +1,48 @@
+.container {
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+    width: 100vw;
+    box-sizing: border-box;
+    background-color: var(--black-bg);
+    color: var(--primary-color);
+    gap: 10px;
+    font-family: "Playpen Sans";
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.left, .right {
+    width: 50vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left {
+    gap: 20px;
+}
+
+.bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-family: "Aldrich";
+    font-size: 10px;
+}
+
+.custom_line {
+	border: none;             
+    border-top: 1px solid rgb(159, 159, 159); 
+    width: 70%;
+}

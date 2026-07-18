@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --black-bg: #0F0F10;
+    --primary-color: #EDEDED;
+    --accent-color: #C9A227;
+    --muted-color: #8A8A8E;
+}
